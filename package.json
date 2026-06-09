@@ -1,0 +1,19 @@
+{
+  "name": "playwright-ts-learn",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript practice — UI & API tests",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui.test.ts",
+    "test:api": "playwright test tests/api.test.ts",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2",
+    "typescript": "^6.0.3"
+  }
+}
